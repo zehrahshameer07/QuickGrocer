@@ -1,4 +1,4 @@
-# QuickGrocer 🛒
+# QuickGrocer 
 ### OceanX Agency – Kotlin Android Assignment
 
 A Blinkit-style mini grocery delivery app built in Kotlin with MVVM architecture.
